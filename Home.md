@@ -1,4 +1,4 @@
-# **Welcome to Ryanair Price analysis in Python [IN PROGRESS]**
+# **Welcome to Ryanair Price analysis in Python**
 
 ### *Characteristics:*
 * Difficulty: _Beginner/Intermediate level_
