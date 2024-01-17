@@ -47,7 +47,7 @@ We'll analyze data from 01/11/2023 to 24/01/2023 and we'll present our insight t
 <br>
 <br>
 
-### Data overview process:
+### Data overview process
 
 **5. Install Packages on Python by Powershell Terminal:**
 
@@ -86,7 +86,7 @@ df.info() # Summary information about the dataframe
 
 ***
 
-### Data manipulation and cleaning process:
+### Data manipulation and cleaning process
 
 **8.Check and remove any duplicates:**
 ```
