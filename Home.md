@@ -118,6 +118,6 @@ Check my viz here->[Tableau Pubblic](https://public.tableau.com/app/profile/davi
 <br>
 <br>
 **INSIGHTS:**
-1. Prices during Christmas season skyrocket around +400% more than the average price.
+1. Prices during Christmas season skyrocket around 500% more than the average price.
 2. Booking with at least 3 days prior we can save 71% in ticket price.
 3. Tuesday and Wednesday seems the cheapest days to fly.
