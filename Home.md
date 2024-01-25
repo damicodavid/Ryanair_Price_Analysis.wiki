@@ -53,7 +53,7 @@ We'll analyze data from 01/11/2023 to 24/01/2023 and we'll present our insight t
 
 ``` 
 
-pip install pandas as pd
+pip install pandas 
 
 ``` 
 
