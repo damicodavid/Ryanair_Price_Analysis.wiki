@@ -112,10 +112,10 @@ Now that we have all the data we'll start the analysis process and then create t
 
 ![Dashboard_Ryanair_v2](https://github.com/damicodavid/Ryanair_Price_Analysis/assets/156213397/3892ad06-bc03-4815-914a-fd742e37fa44)
 
-Check my viz here->[Tableau Pubblic](https://public.tableau.com/app/profile/david.d.amico/viz/Ryanair_Analysis/Dashboard1)
+Check my viz here->[Tableau Pubblic](https://public.tableau.com/app/profile/david.d.amico/viz/Ryanair_Analysis/Main)
 <br>
 <br>
 **INSIGHTS:**
-1. Prices during Christmas season skyrocket around 500% more than the average price.
-2. Booking with at least 3 days prior we can save 71% in ticket price.
+1. Prices during Christmas season skyrocketed ~ 500% more than the average price.
+2. Booking with at least 3 days prior can save 71% in ticket price.
 3. Tuesday and Wednesday seems the cheapest days to fly.
